@@ -4,7 +4,7 @@
 
 This repository contains the public landing page for **RetroPocket**, an independent Android-first project focused on bringing classic handheld gaming libraries together.
 
-- **Website:** https://dfltuzr.github.io/RetroPocket-Site/
+- **Website:** https://dfltuzr.github.io/RetroPocket-Site/\n- **Brand assets:** `assets/retropocket-symbol.svg` and `assets/retropocket-logo.svg`
 - **Main application repository:** [DfltUzr/RetroPocket](https://github.com/DfltUzr/RetroPocket) (private)
 - **Credits:** BY DFLTUZR / JCCHANGC
 
