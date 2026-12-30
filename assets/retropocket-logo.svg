@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" role="img" aria-labelledby="title">
+<title id="title">RetroPocket — One Pocket. Generations of Gaming.</title>
+<rect width="920" height="220" fill="none"/>
+<g transform="translate(12 12) scale(.38)"><svg viewBox="0 0 512 512" width="512" height="512">
+<title id="title">RetroPocket symbol</title><desc id="desc">A handheld game console with a pixel R and a lime orbital ring.</desc>
+<defs>
+ <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2f0df"/><stop offset=".52" stop-color="#b9c2ae"/><stop offset="1" stop-color="#667568"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaff9b"/><stop offset="1" stop-color="#45b83b"/></linearGradient>
+ <radialGradient id="bg"><stop stop-color="#173a22"/><stop offset="1" stop-color="#08130d"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect x="18" y="18" width="476" height="476" rx="100" fill="url(#bg)" stroke="#baff19" stroke-width="13"/>
+<g fill="#54bf42" opacity=".38"><rect x="76" y="124" width="22" height="22"/><rect x="106" y="154" width="15" height="15"/><rect x="64" y="190" width="26" height="26"/><rect x="398" y="112" width="24" height="24"/><rect x="428" y="144" width="18" height="18"/><rect x="390" y="392" width="26" height="26"/><rect x="424" y="362" width="16" height="16"/></g>
+<path d="M68 334 C130 430 334 428 444 276 C470 240 446 208 412 220" fill="none" stroke="#050a07" stroke-width="42" stroke-linecap="round"/>
+<path d="M68 334 C130 430 334 428 444 276 C470 240 446 208 412 220" fill="none" stroke="#baff19" stroke-width="24" stroke-linecap="round"/>
+<g transform="rotate(9 256 254)">
+ <rect x="135" y="70" width="242" height="370" rx="48" fill="#020704" opacity=".7" filter="url(#shadow)"/>
+ <rect x="126" y="60" width="242" height="370" rx="48" fill="#101a14" stroke="url(#edge)" stroke-width="8"/>
+ <rect x="139" y="73" width="216" height="344" rx="38" fill="url(#shell)"/>
+ <rect x="153" y="88" width="188" height="202" rx="24" fill="#07130d" stroke="#182d1e" stroke-width="8"/>
+ <rect x="166" y="101" width="162" height="176" rx="15" fill="#09160e" stroke="#8edc24" stroke-width="3"/>
+ <path d="M205 139h22v22h-22zm44 0h22v22h-22zm-44 44h22v22h-22zm44-22h22v44h-22zm22 22h22v22h-22zm-66 44h66v22h-66z" fill="#baff19"/>
+ <path d="M190 331h58v18h-20v20h-18v-20h-20z" fill="#17221b" stroke="#394a3b" stroke-width="4" stroke-linejoin="round"/>
+ <circle cx="293" cy="338" r="17" fill="#baff19" stroke="#17221b" stroke-width="8"/>
+ <circle cx="327" cy="366" r="13" fill="#9be52c" stroke="#17221b" stroke-width="7"/>
+ <rect x="231" y="388" width="34" height="10" rx="5" fill="#24352a"/>
+ <rect x="274" y="388" width="34" height="10" rx="5" fill="#24352a"/>
+</g>
+</svg></g>
+<text x="230" y="112" fill="#f0f0dc" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" letter-spacing="-3">RETRO<tspan fill="#baff19">POCKET</tspan></text>
+<text x="235" y="157" fill="#9da994" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="5">ONE POCKET. GENERATIONS OF GAMING.</text>
+</svg>
