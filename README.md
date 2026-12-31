@@ -2,7 +2,7 @@
 
 **One Pocket. Generations of Gaming.**
 
-This repository contains the public landing page for **RetroPocket**, an independent Android-first project focused on bringing classic handheld gaming libraries together.
+This repository contains the official public portal for **RetroPocket**, an independent Android-first project focused on bringing classic handheld gaming libraries together.
 
 - **Website:** https://dfltuzr.github.io/RetroPocket-Site/
 - **Brand assets:** `assets/retropocket-symbol.svg` and `assets/retropocket-logo.svg`
@@ -19,7 +19,7 @@ The site has no build step or package dependencies. Edit `index.html`, `styles.c
 
 ## Project status
 
-The website describes the project roadmap. It does not imply that emulator playback is already integrated: the application is still under active development, and in-app emulation remains a planned milestone.
+The website includes the project roadmap, an illustrative app preview, format catalogue, download status, version history, FAQ, and tester acknowledgements. Update the download status and changelog alongside verified app releases. It does not imply that emulator playback is already integrated: the application is still under active development, and in-app emulation remains a planned milestone.
 
 ---
 
