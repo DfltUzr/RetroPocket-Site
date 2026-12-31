@@ -16,6 +16,12 @@ document.addEventListener("click", event => {
 document.addEventListener("keydown", event => {
   if (event.key === "Escape" && nav?.classList.contains("open")) setMenu(false, true);
 });
-window.matchMedia("(min-width: 901px)").addEventListener("change", event => {
+window.matchMedia("(min-width: 681px)").addEventListener("change", event => {
   if (event.matches) setMenu(false);
 });
+
+// Preserve useful links from the previous single-page portal.
+const previousSections = { "#downloads": "./versiones.html#descargas", "#news": "./versiones.html", "#support": "./ayuda.html", "#status": "./#roadmap", "#top": "./#main" };
+if (document.querySelector(".hero") && previousSections[location.hash]) {
+  location.replace(previousSections[location.hash]);
+}

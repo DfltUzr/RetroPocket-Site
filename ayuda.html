@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101710">
+  <meta name="description" content="Guía de importación, formatos y soporte para RetroPocket.">
+  <meta property="og:title" content="Ayuda — RetroPocket">
+  <meta property="og:description" content="Guía de importación, formatos y soporte para RetroPocket.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dfltuzr.github.io/RetroPocket-Site/ayuda.html">
+  <link rel="canonical" href="https://dfltuzr.github.io/RetroPocket-Site/ayuda.html">
+  <title>Ayuda — RetroPocket</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/retropocket-symbol.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="RetroPocket, inicio"><img class="brand-mark" src="./assets/retropocket-symbol.svg" alt=""><span>RETRO<span>POCKET</span></span></a>
+      <button type="button" class="menu-toggle" aria-label="Abrir menú" aria-controls="main-nav" aria-expanded="false">☰</button>
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a href="./">Inicio</a>
+        <a href="./#platforms">Plataformas</a>
+        <a href="./versiones.html">Versiones</a>
+        <a href="./ayuda.html" aria-current="page">Ayuda</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap inner-page">
+      <div class="page-heading"><h1>Ayuda</h1><p>Importación, compatibilidad y reportes de RetroPocket.</p></div>
+      <div class="help-columns">
+        <section class="faq-list" aria-labelledby="faq-title"><h2 id="faq-title">Preguntas frecuentes</h2>
+          <details><summary>¿Cómo importo mis juegos?</summary><p>En Inicio o Biblioteca selecciona Importar juegos y elige tus archivos. RetroPocket no incluye ROMs ni BIOS; usa tus propios archivos obtenidos legalmente.</p></details>
+          <details><summary>¿Ya puedo jugar dentro de RetroPocket?</summary><p>No todavía. La biblioteca es funcional, pero falta integrar los motores de emulación.</p></details>
+          <details><summary>¿Por qué no aparece una carátula?</summary><p>El nombre del archivo o su región puede dificultar la coincidencia con las bases de datos. La búsqueda sigue en mejora continua.</p></details>
+          <details><summary>¿Qué dispositivos son compatibles?</summary><p>La app está diseñada para Android y se ha probado en un Poco X4 Pro 5G. Los requisitos definitivos se anunciarán al validar la emulación.</p></details>
+        </section>
+        <aside class="help-card"><h2>Reportar un problema</h2><p>Desde RetroPocket, abre <strong>Ajustes → Reportar un problema</strong>.</p><p>Completa el formulario y copia tu reporte para compartirlo con el equipo de pruebas. El envío automático todavía no está habilitado.</p></aside>
+      </div>
+      <section id="formatos" class="format-section"><div class="section-heading"><h2>Formatos de importación</h2><p>El catálogo declara estos formatos; su reproducción aún no está integrada.</p></div>
+        <div class="format-table"><table><thead><tr><th scope="col">Plataforma</th><th scope="col">Extensiones</th></tr></thead><tbody><tr><th scope="row">Game Boy / Color / Advance</th><td>.gb, .sgb, .gbc, .gba</td></tr><tr><th scope="row">Nintendo DS / DSi</th><td>.nds, .dsi, .ids</td></tr><tr><th scope="row">Nintendo 3DS / 2DS</th><td>.3ds, .cci, .cxi</td></tr><tr><th scope="row">SEGA Game Gear</th><td>.gg</td></tr><tr><th scope="row">Atari Lynx</th><td>.lnx</td></tr><tr><th scope="row">Neo Geo Pocket / Color</th><td>.ngp, .ngc</td></tr><tr><th scope="row">WonderSwan / Color</th><td>.ws, .wsc</td></tr><tr><th scope="row">Game &amp; Watch</th><td>.mgw</td></tr></tbody></table></div>
+        <p class="format-note"><strong>Archivos comprimidos:</strong> ZIP, RAR, 7Z, TAR, GZ, TGZ, BZ2 y XZ que contengan juegos compatibles.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="footer-inner">
+    <div><a class="brand" href="./"><img class="brand-mark" src="./assets/retropocket-symbol.svg" alt=""><span>RETRO<span>POCKET</span></span></a><p>One Pocket. Generations of Gaming.</p></div>
+    <div class="footer-community"><small>TESTERS</small><span>ImpliedB · pepeac</span></div>
+    <div class="footer-credit"><small>PROYECTO INDEPENDIENTE</small><strong>BY DFLTUZR / JCCHANGC</strong></div>
+  </div></footer>
+</body>
+</html>
